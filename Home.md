@@ -36,7 +36,8 @@ Next, we must assign numerical values to the values that are words, such as Make
 
 The final step in the data processing is returning either the training or testing data.
  
-Comparing Machine Learning models: To save runtime, the best machine model was chosen first. Then, the actual program only uses that model when making predictions, so that all the models are not created every time the program was run. 
+### Comparing Machine Learning models
+To save runtime, the best machine model was chosen first. Then, the actual program only uses that model when making predictions, so that all the models are not created every time the program was run. 
 A very good article was written already written for this exact dataset, where they compared 5 different machine learning algorithms, and they determined that the Gradient Boosting Regressor had the highest training and testing accuracy. The screenshot below shows their results. 
  
 With this information, the current project will use the Gradient Boosting Regressor as it’s main algorithm in making predictions.
